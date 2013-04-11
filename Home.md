@@ -1,1 +1,1 @@
-* [Making a Shield (in progress)](https://github.com/fablabbcn/Smart-Citizen-Kit/wiki/Making-a-Shield-(in-progress))
+* [Making a Shield (in progress)](https://github.com/fablabbcn/Smart-Citizen-Kit/wiki/Making-a-Shield-(in-progress)
