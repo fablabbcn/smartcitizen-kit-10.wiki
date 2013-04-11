@@ -5,12 +5,12 @@ This is are how the pins are laid out on the board. The numbers in brackets are 
 |           |           |
 | --------- | --------- |
 | GND       | GND       |
-| IO2 (9)   | IO3 (10)  |
-| IO0 (5)   | IO1 (13)  |
-| SDA       | SCL       |
-| S4  (A0)  | S5  (A1)  |
-| S2  (A2)  | S3  (A3)  |
-| S0  (A4)  | S1  (A5)  |
+| IO3 (10)  | IO2 (9)   |
+| IO1 (13)  | IO0 (5)   |
+| SCL       | SDA       |
+| S5  (A1)  | S4  (A0)  |
+| S3  (A3)  | S2  (A2)  |
+| S1  (A5)  | S0  (A4)  |
 | VBAT      | VBAT      |
 
 
