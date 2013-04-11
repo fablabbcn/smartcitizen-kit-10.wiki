@@ -29,6 +29,9 @@ If your shield's pins are surface mounted i.e. not going through/below the board
 | S0  (A4)  | S1  (A5)  |
 | VBAT      | VBAT      |
 
+## Voltage Regulation
+
+You connect a 3.3V regulator to VBAT and GND with a couple of capacitors (depending on the regulator you use) to get a steady 3.3v voltage from the battery.
 
 ## Useful links
 
