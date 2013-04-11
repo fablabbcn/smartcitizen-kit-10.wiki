@@ -28,3 +28,8 @@ If your shield's pins are surface mounted i.e. not going through/below the board
 | S2  (A2)  | S3  (A3)  |
 | S0  (A4)  | S1  (A5)  |
 | VBAT      | VBAT      |
+
+
+## Useful links
+
+* http://arduino.cc/en/Hacking/PinMapping32u4
