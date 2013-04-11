@@ -1,7 +1,6 @@
+This is are how the pins are laid out on the board. The numbers in brackets are the actual pin numbers of the microcontroller. Pins IO* are digital and S* are analogue.
 
 # SMART CITIZEN BOARD pin layout
-
-This is are how the pins are laid out on the board. The numbers in brackets are the actual pin numbers of the microcontroller. Pins IO* are digital and S* are analogue.
 
 |           |           |
 | --------- | --------- |
