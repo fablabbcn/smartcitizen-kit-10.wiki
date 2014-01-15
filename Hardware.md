@@ -1,10 +1,8 @@
-Components
-----------
+## Components
 
 Now all the pieces that the SCK consists of will be described. Along each product a link will be attached which redirects to their datasheet.
 
-Core components
----------------
+##Core components
 
 ### RTC Clock
 
@@ -39,8 +37,7 @@ This module enables a device to communicate using the standard IEEE 802.11 (Wi-F
 
 When an Internet connection is not available, data is timestamped and saved in the microSD card, which allows to later upload all the gathered information.
 
-Ambient shield components
--------------------------
+## Ambient shield components
 
 This shield measures, as its name indicates, environmental factors. More precisely: temperature, humidity, CO, NO2, light and noise.
 
