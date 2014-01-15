@@ -2,7 +2,7 @@
 
 Now all the pieces that the SCK consists of will be described. Along each product a link will be attached which redirects to their datasheet.
 
-##Core components
+## Core components
 
 ### RTC Clock
 
