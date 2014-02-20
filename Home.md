@@ -16,8 +16,9 @@
 
 The first step to use and configure a SCK is getting the _Arduino IDE_, which is nothing more than the program you use to upload a program (also called sketch) to an Arduino board. You can [download](http://arduino.cc/en/Main/Software) the appropiate binaries for your operating system from the official website of Arduino. Install drivers if necessary and get the system up and running, as described in the [official website](http://arduino.cc/en/Guide/HomePage) (choose your OS). The SCK core is a modified Arduino, thus you have to select it in the type of board in the Arduino IDE as follows:
 
-*   If you have a new kit coming after the Kickstarter campaign: _Tools&gt;&gt;Board&gt;&gt;Arduino LilyPad Arduino USB_.
-*   If you have a Goteo campaign kit: _Tools&gt;&gt;Board&gt;&gt;Arduino Leonardo_.
+* For SmartCitizen Kit version 1.0 (Goteo campaign) select `Tools/Boards/Arduino Leonardo` on the Arduino IDE (ATmega 32U4 at 16Mhz) 
+
+* For SmartCitizen Kit version 1.1 (Kickstarter campaign) select `Tools/Boards/Lylipad Arduino USB` on the Arduino IDE (ATmega 32U4 at 8Mhz) 
 
 ![Arduino IDE window](http://test.smartcitizen.me/img/Post/6-ArduinoIDE.png)
 
@@ -31,8 +32,9 @@ Next open the main file, `Sck_*.ino`, with the previously downloaded IDE and pre
 
 New Smart Citizen kits are running in 3.3v thanks to an improvement by our team, this means you will have to change to board type on the _Tools&gt;&gt;Boards_ as following:
 
-*   If you have a new kit coming after the Kickstarter campaign: _Tools&gt;&gt;Board&gt;&gt;Arduino LilyPad Arduino USB_.
-*   If you have a Goteo campaign kit: _Tools&gt;&gt;Board&gt;&gt;Arduino Leonardo_.
+* For SmartCitizen Kit version 1.0 (Goteo campaign) select `Tools/Boards/Arduino Leonardo` on the Arduino IDE (ATmega 32U4 at 16Mhz) 
+
+* For SmartCitizen Kit version 1.1 (Kickstarter campaign) select `Tools/Boards/Lylipad Arduino USB` on the Arduino IDE (ATmega 32U4 at 8Mhz) 
 
 For developers:<span style="font-size: 0.8em;"> If you have Git installed in your machine you can just type the following in your terminal: </span>`git clone git://github.com/fablabbcn/Smart-Citizen-Kit.git`
 
