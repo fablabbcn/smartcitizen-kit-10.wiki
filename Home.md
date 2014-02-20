@@ -4,7 +4,7 @@
 
 * [General Hardware Information.](Hardware)
 * [How to configure the kit using serial commands.](Serial-Configuration)
-* [How to make you own shields](Making-a-Shield)
+* [How to make your own shields](Making-a-Shield)
 
 ## Getting Started
 
