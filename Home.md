@@ -1,6 +1,6 @@
 ## Technical information
 
-### Hardware and Firmware documentation.
+### Hardware and Firmware documentation
 
 * [General Hardware Information.](Hardware)
 * [How to configure the kit using serial commands.](Serial-Configuration)
