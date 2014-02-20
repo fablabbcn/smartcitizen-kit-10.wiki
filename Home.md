@@ -10,7 +10,7 @@
 
 ### Quick guide
 
-<iframe src="http://player.vimeo.com/video/67899036?title=0&amp;byline=0&amp;portrait=0" frameborder="0" width="500" height="281"></iframe>
+You can find the complete guide [here](http://smartcitizen.me/posts/view/6).
 
 ### Download and install Arduino IDE
 
