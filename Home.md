@@ -8,8 +8,6 @@
 
 ## Getting Started
 
-### Quick guide
-
 You can find the complete guide [here](http://smartcitizen.me/posts/view/6).
 
 ### Download and install Arduino IDE
