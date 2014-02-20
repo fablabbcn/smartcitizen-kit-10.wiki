@@ -30,7 +30,7 @@ Next open the main file, `Sck_*.ino`, with the previously downloaded IDE and pre
 
 #### Board versions:
 
-New Smart Citizen kits are running in 3.3v thanks to an improvement by our team, this means you will have to change to board type on the _Tools&gt;&gt;Boards_ as following:
+New Smart Citizen kits are running in 3.3v thanks to an improvement by our team, this means you will have to change to board type on the _Tools/Boards_ as following:
 
 * For SmartCitizen Kit version 1.0 (Goteo campaign) select `Tools/Boards/Arduino Leonardo` on the Arduino IDE (ATmega 32U4 at 16Mhz) 
 
