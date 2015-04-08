@@ -1,6 +1,5 @@
 <style type="text/css">
-table {
-    display: table;
+.markdown-body {
     font-size: 10px !important;
 }
 </style>
