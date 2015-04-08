@@ -5,7 +5,7 @@ table {
 }
 </style>
 
-| Smart Citizen Kit |           | SCK 1.0                                                                          | SCK 1.1                                                                             |
+| Smart Citizen Kit |           | SCK 1.0        | SCK 1.1        |
 |:-----------|:---------:|:---------------------------:|:---------------------------:|
 | Data Board        |           |                                                                                  |                                                                                     |
 | MCU               |           | ATMEGA32U4                                                                       | ATMEGA32U4                                                                          |
