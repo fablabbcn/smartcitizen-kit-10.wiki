@@ -1,7 +1,7 @@
 <style type="text/css">
 table {
     display:table;
-    width:50% !important;
+    width:600px !important;
 }
 </style>
 
