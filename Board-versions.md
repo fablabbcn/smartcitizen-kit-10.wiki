@@ -1,10 +1,3 @@
-<style type="text/css">
-table {
-    display: table;
-    width:300px !important;
-}
-</style>
-
 | Smart Citizen Kit |           | SCK 1.0        | SCK 1.1        |
 |:-----------|:---------:|:---------------------------:|:---------------------------:|
 | Data Board        |           |                                                                                  |                                                                                     |
